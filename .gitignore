@@ -1,0 +1,6 @@
+# В публичном репозитории храним Markdown и служебные файлы Git.
+*
+!/.gitignore
+!/README.md
+!/docs/
+!/docs/*.md
